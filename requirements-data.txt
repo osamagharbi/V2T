@@ -1,0 +1,4 @@
+# Data pipeline versions verified on Windows with Python 3.14.2; other platforms untested.
+av==19.0.2
+numpy==2.5.5
+scipy==1.18.1

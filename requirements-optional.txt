@@ -1,0 +1,3 @@
+# Optional viewer and Parquet support; exercised on Windows/Python 3.14.2.
+Pillow==13.0.0
+pyarrow==26.0.1
